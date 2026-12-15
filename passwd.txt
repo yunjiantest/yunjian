@@ -45,7 +45,7 @@ pip install -r requirements.txt
 ```
 
 3. password=landien07
-api_key = "sk-askjdkjhajhjhuuoj123n89jajalksd"
+api_key = "sk-9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c"
 
 ## 使用示例
 
